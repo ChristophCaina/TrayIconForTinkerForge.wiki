@@ -5,7 +5,8 @@ The main reason for this application is, to provide the user a fast and easy way
 
 Therefor, the Application is showing the Service Status with using a green or red TinkerForge Symbol in the Tray.
 It is also showing a small Notification popup if the user is changing the Status of the Service through the application²
-
+  
+  
 ## Online
 ### Online Indicator Icon
 ![OnlineIndicator](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOnlineIndicator.png)
@@ -16,6 +17,8 @@ It is also showing a small Notification popup if the user is changing the Status
 ### Online Notification (Windows 10)
 ![OnlineNotification_Win10](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOnlineNotification_Win10.png)
 
+  
+  
 ## Offline
 ### Offline Indicator Icon
 ![OfflineIndicator](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOfflineIndicator.png)
