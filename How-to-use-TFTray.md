@@ -11,14 +11,20 @@ It is also showing a small Notification popup if the user is changing the Status
 ![OnlineIndicator](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOnlineIndicator.png)
 
 ### Online Notification (Windows 8.1)
-![OnlineNotification](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOnlineNotification.png)
+![OnlineNotification_Win8](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOnlineNotification_Win8.png)
+
+### Online Notification (Windows 10)
+![OnlineNotification_Win10](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOnlineNotification_Win10.png)
 
 ## Offline
 ### Offline Indicator Icon
 ![OfflineIndicator](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOfflineIndicator.png)
 
 ### Offline Notification (Windows 8.1)
-![OfflineNotification](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOfflineNotification.png)
+![OfflineNotification_Win8](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOfflineNotification_Win8.png)
+
+### Offline Notification (Windows 10)
+![OfflineNotification_Win10](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOfflineNotification_Win10.png)
 
 
 ² = currently, the application can't show a notification when the Service Status has changed from outside of the application (in services.msc directly).
