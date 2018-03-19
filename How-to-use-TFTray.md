@@ -32,6 +32,7 @@ It is also showing a small Notification popup if the user is changing the Status
 ### Offline Notification (Windows 10)
 ![OfflineNotification_Win10](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOfflineNotification_Win10.png)
 
+***
 
 ² = currently, the application can't show a notification when the Service Status has changed from outside of the application (in services.msc directly).
 Anyway, the Indicator Icon is changing if the Service Status has changed.
