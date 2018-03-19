@@ -8,14 +8,14 @@ It is also showing a small Notification popup if the user is changing the Status
 
 ## Online
 ### Online Indicator Icon
-![OnlineIndicator](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/OnlineIndicator.png)
+![OnlineIndicator](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOnlineIndicator.png)
 
 ### Online Notification (Windows 8.1)
-![OnlineNotification](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/OnlineNotification.png)
+![OnlineNotification](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOnlineNotification.png)
 
 ## Offline
 ### Offline Indicator Icon
-![OfflineIndicator](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/OfflineIndicator.png)
+![OfflineIndicator](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOfflineIndicator.png)
 
 ### Offline Notification (Windows 8.1)
-![OfflineNotification](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/OfflineNotification.png)
+![OfflineNotification](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOfflineNotification.png)
