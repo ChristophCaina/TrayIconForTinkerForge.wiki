@@ -19,3 +19,8 @@ It is also showing a small Notification popup if the user is changing the Status
 
 ### Offline Notification (Windows 8.1)
 ![OfflineNotification](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFOfflineNotification.png)
+
+
+² = currently, the application can't show a notification when the Service Status has changed from outside of the application (in services.msc directly).
+Anyway, the Indicator Icon is changing if the Service Status has changed.
+Right now, the software is checking the Service Status periodically every x ms and we would show a Notification Message every time, when we're checking if the status of the Service has changed or not.
