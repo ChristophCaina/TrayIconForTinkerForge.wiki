@@ -6,9 +6,11 @@ The main reason for this application is, to provide the user a fast and easy way
 Therefor, the Application is showing the Service Status with using a green or red TinkerForge Symbol in the Tray.
 It is also showing a small Notification popup if the user is changing the Status of the Service through the application²
 
+Also, since TFTray is only a third party application and not related to TinkerForge or the BrickDaemon itself, the application needs full admin rights to be able to stop and start the BrickDaemon Service.
+Due to this, the application is forcing the Windows UAC with every start.
+This makes it difficult to setup the autorun for the application :-(
 
 ***
-
   
 ## 1. Online
 ### Online Indicator Icon
