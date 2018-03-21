@@ -6,13 +6,22 @@ The main reason for this application is, to provide the user a fast and easy way
 Therefor, the Application is showing the Service Status with using a green or red TinkerForge Symbol in the Tray.
 It is also showing a small Notification popup if the user is changing the Status of the Service through the application²
 
-For changing a Service Status from running to stopped or from stopped back to running, the application needs full administrator rights to do this.
-If the application is not already running with admin privileges, the Windows UAC will pop up as soon as one of the tasks (Start / Stop) will be called.
+Since Windows Vista, an application is not running with the privileges of he currently logged in user.
+For all changes that needs to be done on the Computer an application needs higher privileges.
+This is also valid for starting or stopping a Service on Windows.
 
-If the user is accepting the UAC Dialog with YES, the application will restart with Admin privileges - but it won't continue with the requested action automatically.
-The user needs to select the last action that he wanted to perform again.
+Windows will show a Dialog, the so called UAC if an Application is requesting Administrative rights for performing any kind of changes on the system.
 
+For TFTray, this means, that the Application will be forced to show the UAC Dialog.
+If the user is accepting the request, the Application needs to be restarted with the new privileges.
 ![Windows UAC Dialog](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFUacDialog.png)
+
+F.e. the Application will be started and detect, that the BrickDaemon is not running.
+Then, we are showing the red offline Icon and our notification - but as soon, as the User will start the Service, the application is checking if it already has Administrator rights.
+If not, the UAC will be shown and the Application is restarting after the Userconfirmation.
+Now, the user needs select "Start" again, to start the BrickDaemon.
+
+It is only needed to set this privilege once during the runtime of the application.
 
 ***
   
