@@ -6,9 +6,11 @@ The main reason for this application is, to provide the user a fast and easy way
 Therefor, the Application is showing the Service Status with using a green or red TinkerForge Symbol in the Tray.
 It is also showing a small Notification popup if the user is changing the Status of the Service through the application²
 
-Also, since TFTray is only a third party application and not related to TinkerForge or the BrickDaemon itself, the application needs full admin rights to be able to stop and start the BrickDaemon Service.
-Due to this, the application is forcing the Windows UAC with every start.
-This makes it difficult to setup the autorun for the application :-(
+For changing a Service Status from running to stopped or from stopped back to running, the application needs full administrator rights to do this.
+If the application is not already running with admin privileges, the Windows UAC will pop up as soon as one of the tasks (Start / Stop) will be called.
+
+If the user is accepting the UAC Dialog with YES, the application will restart with Admin privileges - but it won't continue with the requested action automatically.
+The user needs to select the last action that he wanted to perform again.
 
 ***
   
