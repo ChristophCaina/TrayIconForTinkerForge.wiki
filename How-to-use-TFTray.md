@@ -12,6 +12,8 @@ If the application is not already running with admin privileges, the Windows UAC
 If the user is accepting the UAC Dialog with YES, the application will restart with Admin privileges - but it won't continue with the requested action automatically.
 The user needs to select the last action that he wanted to perform again.
 
+![Windows UAC Dialog](https://christoph.caina.family/dev/TinkerForge/TFTray/doc/img/TFUacDialog.png)
+
 ***
   
 ## 1. Online
